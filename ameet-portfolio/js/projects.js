@@ -185,17 +185,45 @@ document.addEventListener("DOMContentLoaded", () => {
       </div>`).join("");
   }
 
-  /* ---- Achievements ---- */
-  const achievementsGrid = document.getElementById("achievements-grid");
-  if (achievementsGrid) {
-    achievementsGrid.innerHTML = achievements.map(a => `
-      <div class="achievement-card reveal">
-        <span class="tag">${a.category}</span>
-        <h4>${a.title}</h4>
-        <p>${a.description}</p>
-      </div>`).join("");
-  }
 
+/* ---- Achievements ---- */
+
+const achievementsGrid = document.getElementById("achievements-grid");
+
+if (achievementsGrid && Array.isArray(achievements)) {
+  achievementsGrid.innerHTML = achievements.map((a) => `
+    <article class="achievement-card reveal">
+
+      ${
+        a.image
+          ? `
+            <a
+              href="${a.image}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="achievement-image-link"
+              aria-label="View ${a.title} certificate"
+            >
+              <img
+                src="${a.image}"
+                alt="${a.title} certificate"
+                class="achievement-image"
+                loading="lazy"
+              />
+            </a>
+          `
+          : ""
+      }
+
+      <span class="tag">${a.category}</span>
+
+      <h4>${a.title}</h4>
+
+      <p>${a.description}</p>
+
+    </article>
+  `).join("");
+}
   /* ---- Currently exploring ---- */
   const exploringGrid = document.getElementById("exploring-grid");
   if (exploringGrid) {
