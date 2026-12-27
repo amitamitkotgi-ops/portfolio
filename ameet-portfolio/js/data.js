@@ -180,6 +180,77 @@ const PORTFOLIO_DATA = {
 },
 
     {
+  id: "bharat-breed-ai",
+  title: "BHARAT BREED AI",
+  subtitle: "AI-Powered Indigenous Cattle Breed Identification",
+  categories: ["AI", "Web"],
+  description: "An AI-powered Computer Vision platform concept designed to identify nine indigenous Indian cattle breeds from images.",
+  technologies: [
+    "Python",
+    "PyTorch",
+    "Computer Vision",
+    "Deep Learning",
+    "Grad-CAM"
+  ],
+  github: "https://github.com/amitamitkotgi-ops",
+  demo: "",
+  status: "Selected — HackVally 2026 Round 1",
+  problem: "Identifying indigenous Indian cattle breeds from images can be challenging without specialized knowledge.",
+  solution: "A proposed image-classification platform designed to recognize nine indigenous cattle breeds using Deep Learning.",
+  features: [
+    "Image-based cattle breed identification",
+    "Classification of nine indigenous breeds",
+    "Top-3 prediction results",
+    "Explainable AI using Grad-CAM",
+    "User-friendly breed identification interface"
+  ],
+  architecture: "Input image → Image preprocessing → Deep Learning classifier → Top-3 predictions → Grad-CAM explanation → User interface.",
+  futureImprovements: [
+    "Evaluate model performance on diverse cattle images",
+    "Improve classification accuracy",
+    "Expand the breed dataset",
+    "Build a deployable mobile-friendly interface"
+  ]
+},
+
+    {
+  id: "cropcare-ai",
+  title: "CROPCARE AI",
+  subtitle: "AI-Powered Tomato Disease Detection & Agricultural Intelligence",
+  categories: ["AI", "Web"],
+  description: "An AI-powered agricultural platform concept combining tomato disease classification with environmental and location-aware agricultural intelligence.",
+  technologies: [
+    "Python",
+    "PyTorch",
+    "MobileNetV3",
+    "OpenCV",
+    "FastAPI",
+    "Streamlit",
+    "SQLite",
+    "RAG"
+  ],
+  github: "https://github.com/amitamitkotgi-ops/CROPCARE-AI-.git",
+  demo: "",
+  status: "HackVally 2026 — Round 2, PS 01",
+  problem: "Farmers need accessible ways to identify tomato plant diseases and understand relevant agricultural conditions.",
+  solution: "A proposed platform combining image-based disease classification and agricultural information assistance.",
+  features: [
+    "Tomato disease classification using MobileNetV3",
+    "Five disease classes",
+    "Image processing using OpenCV",
+    "Disease diagnosis context",
+    "Environmental and GeoDisease intelligence",
+    "Kannada AI agricultural assistance using RAG"
+  ],
+  architecture: "Plant image → OpenCV preprocessing → MobileNetV3 classification → FastAPI services → Agricultural intelligence → Streamlit interface.",
+  futureImprovements: [
+    "Evaluate the classifier on real-world plant images",
+    "Improve diagnosis reliability",
+    "Expand agricultural knowledge sources",
+    "Validate location-aware recommendations"
+  ]
+},
+    {
       id: "bankmate-ai",
       title: "BANKMATE AI",
       subtitle: "AI-Powered Banking Customer Query Assistant",
