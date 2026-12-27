@@ -133,8 +133,8 @@ const PORTFOLIO_DATA = {
       { name: "Renewable Energy Technology", level: "Project Experience" }
     ]
   },
-
-  filters: ["All", "Embedded", "IoT", "Electronics", "FPGA", "Web", "Energy"],
+filters: [
+  "All", "Embedded", "IoT", "Electronics", "FPGA", "Web", "Energy", "AI"],
 
   projects: [
 
