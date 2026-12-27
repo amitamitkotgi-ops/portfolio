@@ -428,35 +428,40 @@ filters: [
     { title: "Future Engineering Career", description: "Working toward an internship or entry-level role in embedded systems or IoT." }
   ],
 
-  
-  // Only real, editable achievements — no invented awards or numbers.
-  achievements: [
-    {
-      category: "Hackathon",
-      title: "3rd Prize — KLE Tech HackFest 2026",
-      description: "Won 3rd prize with Team GRIDGUARD AI for an AI-powered industrial energy monitoring and anomaly detection system."
-    },
-    {
-      category: "Technical Events",
-      title: "Resonance Transistron 2026, KLE Tech",
-      description: "Competed with a Portable Battery Condition Tester built around the LM393 comparator."
-    },
-    {
-      category: "Technical Events",
-      title: "Buildverse Challenge League, KLE Tech (Pleiades Fest)",
-      description: "Selected a Smart Energy Monitor project for the challenge league."
-    }
-  ],
-
-  exploring: [
-    "Embedded Systems",
-    "IoT",
-    "FPGA / Verilog",
-    "VLSI",
-    "AI for Engineering",
-    "Smart Energy Systems"
-  ]
-};
 
 
-  
+// Only real, editable achievements — no invented awards or numbers.
+
+achievements: [
+  {
+    category: "Hackathon",
+    title: "3rd Prize — KLE Tech HackFest 2026",
+    description: "Won 3rd prize with Team GRIDGUARD AI for an AI-powered industrial energy monitoring and anomaly detection system.",
+    image: "assets/projects/hackFest-2026-certificate.jpg"
+  },
+  {
+    category: "National Level Hackathon",
+    title: "HackVally 2026 — Participation",
+    description: "Participated in the 24-hour National Level Hackathon organized by Jain College of Engineering and Research, Belagavi, on 13–14 November 2026. Our team was selected in Round 1 with BHARAT BREED AI and worked on CROPCARE AI in Round 2, Problem Statement 01.",
+    image: "assets/projects/hackvally-2026-certificate.jpg"
+  },
+  {
+    category: "Technical Events",
+    title: "Resonance Transistron 2026, KLE Tech",
+    description: "Competed with a Portable Battery Condition Tester built around the LM393 comparator."
+  },
+  {
+    category: "Technical Events",
+    title: "Buildverse Challenge League, KLE Tech (Pleiades Fest)",
+    description: "Selected a Smart Energy Monitor project for the challenge league."
+  }
+],
+
+exploring: [
+  "Embedded Systems",
+  "IoT",
+  "FPGA / Verilog",
+  "VLSI",
+  "AI for Engineering",
+  "Smart Energy Systems"
+]
