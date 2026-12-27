@@ -469,3 +469,4 @@ exploring: [
   "AI for Engineering",
   "Smart Energy Systems"
 ]
+};
