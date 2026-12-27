@@ -1116,3 +1116,48 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   .hero-meta { flex-wrap: wrap; gap: 18px; }
   .stats-row { grid-template-columns: 1fr 1fr; }
 }
+/* =================================
+   ACHIEVEMENT CERTIFICATE STYLING
+================================= */
+
+.achievement-card {
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.achievement-image-link {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 12px;
+  margin-bottom: 18px;
+}
+
+.achievement-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: var(--bg-secondary, #111827);
+  border: 1px solid var(--border, rgba(255, 255, 255, 0.12));
+  border-radius: 12px;
+  padding: 8px;
+  transition: transform 0.3s ease;
+}
+
+.achievement-image-link:hover .achievement-image {
+  transform: scale(1.02);
+}
+
+.achievement-card .tag {
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.achievement-card h4 {
+  margin-bottom: 10px;
+}
+
+.achievement-card p {
+  line-height: 1.7;
+}
